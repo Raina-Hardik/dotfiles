@@ -63,6 +63,7 @@
 hl.config({
   input = {
     kb_layout = "us",
+    kb_options = "", -- clear Omarchy's compose:caps so Caps Lock is Caps Lock
     repeat_rate = 40,
     repeat_delay = 250,
     numlock_by_default = true,
