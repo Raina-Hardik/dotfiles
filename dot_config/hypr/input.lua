@@ -63,7 +63,7 @@
 hl.config({
   input = {
     kb_layout = "us",
-    kb_options = "", -- clear Omarchy's compose:caps so Caps Lock is Caps Lock
+    kb_options = "omarchy:shift_caps_compose", -- Caps stays Caps Lock; Shift+Caps is Compose
     repeat_rate = 40,
     repeat_delay = 250,
     numlock_by_default = true,
