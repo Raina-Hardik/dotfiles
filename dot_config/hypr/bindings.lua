@@ -55,7 +55,7 @@ o.rebind("SUPER + SHIFT + ALT + X", "Hermes", "omarchy-launch-tui hermes")
 
 -- Restore the pre-Lua launcher layout: Super+Space = Walker apps, Super+Alt+Space = Omarchy menu.
 o.rebind("SUPER + SPACE", "Launch apps", "launch-walker")
-o.rebind("SUPER + ALT + SPACE", "Omarchy menu", { menu = "root" })
+o.rebind("SUPER + ALT + SPACE", "Omarchy menu", "omarchy-menu toggle")
 o.rebind("SUPER + CTRL + E", "Emoji picker", "launch-walker -m symbols")
 
 -- Drop the default Google Maps webapp binding; leave Super+Shift+S unbound.

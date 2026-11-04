@@ -60,3 +60,6 @@ hl.layer_rule({ name = "walker-no-anim", match = { namespace = "walker" }, no_an
 -- Pre-Lua transparency levels (Omarchy's new default is 0.985 0.96).
 o.transparent_window({ tag = "terminal" }, "0.97 0.9")
 o.transparent_window("(omawrite|1[pP]assword|com\\.onepassword\\.OnePassword|org\\.gnome\\.Nautilus)", "0.97 0.9")
+
+-- Two columns that exactly fill the screen (Omarchy default 0.49 leaves a ~1% gap on each side).
+hl.config({ scrolling = { column_width = 0.5 } })
