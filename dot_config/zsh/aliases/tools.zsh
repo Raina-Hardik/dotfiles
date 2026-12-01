@@ -3,7 +3,12 @@
 # (`c`/opencode, `cy`/codex, `r`/rails).
 
 # Clear scrollback, then Claude with permission prompts off.
-alias cx='printf "\033[2J\033[3J\033[H" && claude --permission-mode bypassPermissions'
+# Drops ANTHROPIC_API_KEY so Claude uses the claude.ai subscription; the key
+# (from api-keys) is for opencode.
+cx() {
+  printf "\033[2J\033[3J\033[H"
+  env -u ANTHROPIC_API_KEY claude --permission-mode bypassPermissions "$@"
+}
 
 alias d='docker'
 alias t='tmux attach || tmux new -s Work'
