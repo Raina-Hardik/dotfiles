@@ -13,6 +13,7 @@ not_found_auto_install = false
 [tools]
 antigravity-cli = "latest"
 chezmoi = "latest"
+crush = { version = "latest", minimum_release_age = "0s", lazy = true, auto_update = "4h" }
 go = "latest"
 node = "latest"
 rust = "latest"
