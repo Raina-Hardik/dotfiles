@@ -13,10 +13,12 @@ not_found_auto_install = false
 [tools]
 antigravity-cli = "latest"
 chezmoi = "latest"
+codex = "latest"
 gh = "latest"
 go = "latest"
 node = "latest"
 "npm:@playwright/cli" = "latest"
+opencode = "latest"
 rust = "latest"
 uv = "latest"
 
