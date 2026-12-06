@@ -32,8 +32,6 @@ local term = "uwsm-app -- xdg-terminal-exec --dir=" .. cwd
 
 o.rebind("SUPER + ALT + RETURN", "Tmux", term .. ' bash -c "tmux attach || tmux new -s Work"')
 o.rebind("SUPER + SHIFT + RETURN", "GitHub", o.launch_webapp("https://github.com"))
-o.rebind("SUPER + SHIFT + F", "File manager", "uwsm-app -- nautilus --new-window")
-o.rebind("SUPER + ALT + SHIFT + F", "File manager (cwd)", "uwsm-app -- nautilus --new-window " .. cwd)
 o.rebind("SUPER + SHIFT + B", "Browser", "omarchy-launch-browser")
 o.rebind("SUPER + SHIFT + ALT + B", "Browser (private)", "omarchy-launch-browser --private")
 o.rebind("SUPER + SHIFT + N", "Editor", "omarchy-launch-editor")
