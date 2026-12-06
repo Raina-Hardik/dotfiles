@@ -146,7 +146,7 @@ disable = ["gcloud", "pnpm", "cursor_agent", "pi", "system"]
 [commands]
 # Plain Arch upgrade, bypassing omarchy-update (Omarchy's pacman guard is
 # disabled via /etc/pacman.d/hooks/00-omarchy-update-guard.hook -> /dev/null).
-"Arch packages (yay)" = "yay -Syu"
+"Arch packages (yay)" = "yay -Syu --noconfirm"
 # "Python Environment" = "~/dev/.env/bin/pip install -i https://pypi.python.org/simple -U --upgrade-strategy eager jupyter"
 # "Custom command using interactive shell (unix)" = "-i vim_upgrade"
 
