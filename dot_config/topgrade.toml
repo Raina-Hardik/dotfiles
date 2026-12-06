@@ -29,7 +29,9 @@
 
 # Disable specific steps - same options as the command line flag
 # disable = ["system", "emacs"]
-disable = ["gcloud", "pnpm", "cursor_agent", "pi"]
+# "system" is off: on Omarchy it runs `omarchy-update -y`, which auto-runs
+# migrations unreviewed. Pacman/AUR go through the yay custom command instead.
+disable = ["gcloud", "pnpm", "cursor_agent", "pi", "system"]
 
 # Run these steps before all others
 # first = ["chezmoi"]
@@ -142,6 +144,9 @@ disable = ["gcloud", "pnpm", "cursor_agent", "pi"]
 
 # Custom commands
 [commands]
+# Plain Arch upgrade, bypassing omarchy-update (Omarchy's pacman guard is
+# disabled via /etc/pacman.d/hooks/00-omarchy-update-guard.hook -> /dev/null).
+"Arch packages (yay)" = "yay -Syu"
 # "Python Environment" = "~/dev/.env/bin/pip install -i https://pypi.python.org/simple -U --upgrade-strategy eager jupyter"
 # "Custom command using interactive shell (unix)" = "-i vim_upgrade"
 
