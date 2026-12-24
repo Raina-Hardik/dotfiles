@@ -12,6 +12,7 @@ not_found_auto_install = false
 
 [tools]
 antigravity-cli = "latest"
+"cargo:forgejo-cli" = "latest"
 chezmoi = "latest"
 codex = "latest"
 gh = "latest"
