@@ -37,7 +37,6 @@ o.rebind("SUPER + SHIFT + ALT + B", "Browser (private)", "omarchy-launch-browser
 o.rebind("SUPER + SHIFT + N", "Editor", "omarchy-launch-editor")
 o.rebind("SUPER + SHIFT + D", "Docker", "omarchy-launch-tui lazydocker")
 o.rebind("SUPER + SHIFT + G", "Yazi", term .. " yazi")
-o.rebind("SUPER + SHIFT + O", "Affine", o.launch_webapp_sole("Affine", "https://affine.shorthair-micro.ts.net"))
 o.rebind("SUPER + SHIFT + W", "WhatsApp", o.launch_webapp_sole("WhatsApp", "https://web.whatsapp.com/"))
 o.rebind("SUPER + SHIFT + SLASH", "Steam", o.launch_sole("^steam$", "steam"))
 
